@@ -102,6 +102,7 @@ Instead of only displaying destination information, the application provides an 
 * Live Google Maps and route planning
 * 
 * Hotel and flight recommendations
+* 
 * More advanced AI-powered trip planning
 * User accounts and saved trips
 * Trip sharing functionality
