@@ -98,6 +98,7 @@ Instead of only displaying destination information, the application provides an 
 ## 🔮 Future Improvements
 
 * Integration with real-time travel APIs
+* 
 * Live Google Maps and route planning
 * Hotel and flight recommendations
 * More advanced AI-powered trip planning
