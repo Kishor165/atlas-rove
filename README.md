@@ -28,6 +28,7 @@ The website allows users to explore destinations, search and filter locations ba
 * 📅 **Personalized Itinerary** – Generate a structured 3-day travel plan.
 * 
 * 🎨 **Modern UI/UX** – Clean, responsive, and visually engaging travel-focused design.
+* 
 * ✨ **Interactive Animations** – Smooth transitions, hover effects, and interactive elements.
 * 📱 **Responsive Design** – Designed to work across different screen sizes.
   
