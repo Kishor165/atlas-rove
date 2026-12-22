@@ -19,7 +19,6 @@ The website allows users to explore destinations, search and filter locations ba
 * 🗺️ **Destination Details** – Explore recommended places and experiences for each destination.
 * 🤖 **Trip Assistant** – Interact with the travel assistant based on your preferred travel style.
 * 📅 **Personalized Itinerary** – Generate a structured 3-day travel plan.
-* 
 * 🎨 **Modern UI/UX** – Clean, responsive, and visually engaging travel-focused design.
 * 
 * ✨ **Interactive Animations** – Smooth transitions, hover effects, and interactive elements.
